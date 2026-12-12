@@ -11,6 +11,8 @@ const pages = [
     '',
     'roster.html',
     'history.html',
+    'events.html',
+    'photos.html',
     'hostesw.html',
     'fundraising.html',
     'sponsorships.html',

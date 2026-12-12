@@ -1,0 +1,43 @@
+doctype html
+html(lang='en')
+
+    head
+        - var pageTitle = 'ESW Event Galleries by Steve Vincent | Empire State Wrestling'
+        - var pageDescription = 'Photos from Empire State Wrestling events, with galleries by Steve Vincent Photography.'
+        - var canonicalPath = 'photos.html'
+        include includes/head-seo
+        include includes/css
+
+    body.photos-page
+
+        include includes/header
+
+        include includes/navbar
+
+        section.page-section.cta.photos-intro
+            .container
+                .row
+                    .col-xl-10.mx-auto
+                        .card.card-panel.rounded.p-4.text-center
+                            h2.section-heading.mb-2
+                                span.section-heading-upper Event Galleries
+                                span.section-heading-lower Photos
+                            p.mb-0
+                                | Photos by
+                                |
+                                a(href='https://stevevphoto.com/work', target='_blank') Steve Vincent Photography
+
+        section.page-section.photos-grid
+            .container
+                .row.g-4
+                    each gallery in galleries
+                        .col-md-6.col-lg-4
+                            a.photo-card-link(href=gallery.href, target='_blank')
+                                .card.photo-card.h-100.text-center
+                                    img.card-img-top(src=gallery.cover, alt=gallery.title, loading='lazy', referrerpolicy='no-referrer')
+                                    .card-body.p-3
+                                        h3.card-title.h5.mb-0= gallery.title
+
+        include includes/footer
+
+        include includes/scripts

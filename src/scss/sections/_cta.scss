@@ -16,7 +16,7 @@
             bottom: -0.7rem;
             left: -0.7rem;
             right: -0.7rem;
-            border: 0.27rem solid $modals;
+            border: 0.27rem solid $border-layer;
             z-index: -1;
         }
     }
@@ -36,7 +36,7 @@
         bottom: -0.7rem;
         left: -0.7rem;
         right: -0.7rem;
-        border: 0.27rem solid $modals;
+        border: 0.27rem solid $border-layer;
         z-index: -1;
         pointer-events: none;
     }

@@ -109,8 +109,13 @@ header {
 }
 
 .bg-faded {
-    background-color: $modals;
+    background-color: $secondary;
+    color: $modals;
     border: 3px solid $primary;
+
+    a {
+        color: lighten($primary, 18%);
+    }
 }
 
 .button-wrapper a {

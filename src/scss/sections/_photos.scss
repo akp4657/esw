@@ -1,0 +1,71 @@
+.photos-page {
+    .photos-intro {
+        margin-top: 2rem;
+        margin-bottom: 0;
+        padding-top: 2rem;
+        padding-bottom: 1.25rem;
+    }
+
+    .photos-grid {
+        margin-top: 1.25rem;
+        margin-bottom: 2.5rem;
+    }
+}
+
+.photo-card-link {
+    color: inherit;
+    text-decoration: none;
+    display: block;
+    height: 100%;
+}
+
+.photo-card {
+    overflow: hidden;
+    border-radius: 0.5rem;
+
+    img {
+        width: 100%;
+        height: 180px;
+        object-fit: cover;
+    }
+
+    .card-title {
+        color: $modals;
+        font-size: 1rem;
+        font-weight: bold;
+    }
+}
+
+.card-panel {
+    background-color: $secondary;
+    color: $modals;
+    border: 3px solid $primary;
+    border-radius: 0.5rem;
+    position: relative;
+
+    &:before {
+        border-radius: 0.5rem;
+        content: '';
+        position: absolute;
+        top: -0.7rem;
+        bottom: -0.7rem;
+        left: -0.7rem;
+        right: -0.7rem;
+        border: 0.27rem solid $border-layer;
+        z-index: -1;
+        pointer-events: none;
+    }
+
+    a {
+        color: lighten($primary, 18%);
+    }
+
+    .table {
+        --bs-table-bg: transparent;
+        --bs-table-color: #{$modals};
+        --bs-table-striped-bg: #{rgba($modals, 0.08)};
+        --bs-table-striped-color: #{$modals};
+        --bs-table-border-color: #{rgba($modals, 0.18)};
+        color: $modals;
+    }
+}

@@ -1,0 +1,101 @@
+doctype html
+html(lang='en')
+
+    head
+        - var pageTitle = 'ESW Events – Upcoming Shows & Results | Empire State Wrestling'
+        - var pageDescription = 'Upcoming Empire State Wrestling events, ticket links, and results from the latest show.'
+        - var canonicalPath = 'events.html'
+        include includes/head-seo
+        include includes/css
+
+    body
+
+        include includes/header
+
+        include includes/navbar
+
+        section.page-section.cta
+            .container
+                .row
+                    .col-xl-10.mx-auto
+                        .card.card-panel.rounded.p-5
+                            h2.section-heading.mb-4.text-center
+                                span.section-heading-upper Upcoming Event
+                                span.section-heading-lower Ring Jams!
+                            .esw-framed.mb-4
+                                img.img-fluid.d-block.w-100(src='assets/img/ringjams.jpg', alt='ESW Ring Jams poster')
+                            p.mb-2
+                                strong Date:
+                                |  Saturday, January 9, 2027
+                            p.mb-2
+                                strong Time:
+                                |  6:00 p.m.
+                            p.mb-2
+                                strong Venue:
+                                |  Frontier Volunteer Fire Company, Niagara Falls, NY
+                            p.mb-0
+                                strong Tickets:
+                                |  
+                                a(href='https://ticketpeak.com/go/eswwrestling/events/12752-Ring%20Jams!/38998', target='_blank') Tickets on Sale Now!
+
+        section.page-section.cta
+            .container
+                .row
+                    .col-xl-10.mx-auto
+                        .card.card-panel.rounded.p-5
+                            h2.section-heading.mb-4.text-center
+                                span.section-heading-upper Last Show Results
+                                span.section-heading-lower WrestleBash XVI
+                            p.mb-1
+                                strong Date:
+                                |  November 13, 2026
+                            p.mb-1
+                                strong Venue:
+                                |  Buffalo RiverWorks
+                            p.mb-4
+                                strong Attendance:
+                                |  572
+                            .table-responsive
+                                table.table.table-striped.mb-0
+                                    thead
+                                        tr
+                                            th(scope='col') Match
+                                            th(scope='col') Result
+                                    tbody
+                                        tr
+                                            td Pre-show tag team match
+                                            td Edge of Hope (Rahne and Mattick) defeated The Function (Blast and Constant)
+                                        tr
+                                            td DiPaolo Cup last-chance battle royal
+                                            td John McChesney won the last-chance battle royal
+                                        tr
+                                            td Singles match
+                                            td Cheech defeated Channing Decker
+                                        tr
+                                            td ESW Tag Team Championship
+                                            td Edge of Hope (Richter and Crowe) defeated Bang and Matthews to retain the ESW Tag Team Championship
+                                        tr
+                                            td Singles match
+                                            td Cloudy defeated The Witch Doctor
+                                        tr
+                                            td Singles match
+                                            td Steph De Lander defeated Sydney West
+                                        tr
+                                            td Singles match
+                                            td The Blade defeated Mance Warner
+                                        tr
+                                            td ESW Interstate Championship
+                                            td Chris Cooper defeated Will Calrissian and Vinnie Moon to retain the ESW Interstate Championship
+                                        tr
+                                            td Singles match
+                                            td Vince Valor and Gavin Glass ended in a no-contest
+                                        tr
+                                            td ESW Heavyweight Championship
+                                            td Gregory Iron defeated Leon Ruff to retain the ESW Heavyweight Championship
+                                        tr
+                                            td Ilio DiPaolo Memorial Cup
+                                            td Spencer Slade defeated JTG, TARIK, Matt McCoy, Bill Collier, and John McChesney to retain the Ilio DiPaolo Memorial Cup
+
+        include includes/footer
+
+        include includes/scripts

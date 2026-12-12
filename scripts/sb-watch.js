@@ -2,11 +2,14 @@
 
 const _ = require('lodash');
 const chokidar = require('chokidar');
+const fs = require('fs');
 const upath = require('upath');
 const renderAssets = require('./render-assets');
 const renderPug = require('./render-pug');
 const renderScripts = require('./render-scripts');
 const renderSCSS = require('./render-scss');
+
+const baseUrl = process.env.SITE_BASE_URL || 'https://eswwrestling.com';
 
 const watcher = chokidar.watch('src', {
     persistent: true,
@@ -64,16 +67,27 @@ function _handlePug(filePath, watchEvent) {
         if (filePath.match(/includes/) || filePath.match(/mixins/) || filePath.match(/\/pug\/layouts\//)) {
             return _renderAllPug();
         }
-        return renderPug(filePath);
+        return renderPug(filePath, _pugLocals(filePath));
     }
     if (!filePath.match(/includes/) && !filePath.match(/mixins/) && !filePath.match(/\/pug\/layouts\//)) {
-        return renderPug(filePath);
+        return renderPug(filePath, _pugLocals(filePath));
     }
+}
+
+function _pugLocals(filePath) {
+    const locals = { baseUrl };
+    if (filePath.endsWith('roster.pug')) {
+        locals.wrestlers = JSON.parse(fs.readFileSync('./roster.json', 'utf8'));
+    }
+    if (filePath.endsWith('photos.pug')) {
+        locals.galleries = JSON.parse(fs.readFileSync('./src/photo-galleries.json', 'utf8'));
+    }
+    return locals;
 }
 
 function _renderAllPug() {
     _.each(allPugFiles, (value, filePath) => {
-        renderPug(filePath);
+        renderPug(filePath, _pugLocals(filePath));
     });
 }
 
