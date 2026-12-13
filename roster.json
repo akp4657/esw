@@ -244,12 +244,6 @@
     "image": "assets/img/roster/Brian_DeVille.jpg"
   },
   {
-    "name": "Chris Gullo",
-    "category": "Staff",
-    "description": "",
-    "image": "assets/img/roster/Chris_Gullo.jpg"
-  },
-  {
     "name": "D.J. Jarka",
     "category": "Staff",
     "description": "",
@@ -262,7 +256,7 @@
     "image": "assets/img/roster/William_Issac.jfif"
   },
   {
-    "name": "AJ",
+    "name": "A.J. Reimers",
     "category": "Staff",
     "description": "",
     "image": "assets/img/roster/AJ.jpg"
@@ -290,11 +284,5 @@
     "category": "Staff",
     "description": "",
     "image": "assets/img/roster/Rob_Sanderson.jpg"
-  },
-  {
-    "name": "Ryan Rice",
-    "category": "Staff",
-    "description": "Ref",
-    "image": "assets/img/roster/Ryan_Rice.jpg"
   }
 ]
